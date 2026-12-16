@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>多哥科技工作室 官網第六版</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 沉穩、可信、話少；像一份工程公司的年報封面
+   IDEA: 米白紙面上，一塊真的電路板被好好打光；橘色只在請對方行動的地方大方出現
+   COLOUR and TYPE: 米白 #F1EEE6、深紙 #E7E3D9、墨 #1C1B19、品牌橘 #ED722E；思源黑體 + IBM Plex Sans，400/500/600，內文 18px
+   LAYOUT: 細導覽 → 黏住的 3D 舞台（一片變一整批）→ 三個漂浮產品 → 服務索引 → 四步流程 → 關於 → 橘色聯絡區 → 墨色頁尾 */
+:root{color-scheme:light;--paper:#F1EEE6;--paper2:#E7E3D9;--ink:#1C1B19;--ink2:#4A4740;--mute:#605C54;--line:rgba(28,27,25,.14);--or:#ED722E;--or2:#E2651F;--brown:#3A1E0C;--logo:#F86E0B;
+ --f:"IBM Plex Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;--ease:cubic-bezier(.2,.75,.1,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;-webkit-text-size-adjust:100%;overflow-x:clip;scrollbar-color:#B9B2A4 var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 18px/1.85 var(--f);overflow-x:clip;-webkit-font-smoothing:antialiased;font-feature-settings:"palt" 0}
+h1,h2,h3{margin:0;font-weight:500;line-height:1.2;letter-spacing:.02em;text-wrap:balance}
+p{margin:0;text-wrap:pretty}a{color:inherit}
+.nw{white-space:nowrap}
+.pr p,.steps p,.idx p,.facts dd,.head p,.cta .sub{word-break:keep-all;overflow-wrap:anywhere}[hidden]{display:none!important}
+.wrap{max-width:1280px;margin:0 auto;padding:0 max(5vw,22px)}
+::selection{background:rgba(237,114,46,.28);color:var(--ink)}
+::-webkit-scrollbar{width:12px}::-webkit-scrollbar-thumb{background:#B9B2A4;border:3px solid var(--paper);border-radius:2px}::-webkit-scrollbar-track{background:var(--paper)}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+input,textarea{caret-color:var(--or)}::placeholder{color:#6F6A61;opacity:1}
+.num{font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 30px;border:0;border-radius:2px;font:500 18px/1 var(--f);letter-spacing:.06em;text-decoration:none;cursor:pointer;color:var(--ink);background:var(--or);transition:background-color .25s,color .25s,box-shadow .25s}
+.btn:hover{background:var(--or2);box-shadow:0 8px 20px -10px rgba(120,48,10,.55)}
+.btn.k{background:var(--ink);color:var(--paper)}
+.btn.k:hover{background:#34322E;box-shadow:0 8px 20px -10px rgba(28,27,25,.6)}
+.btn.line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--paper)}
+.sec{padding:clamp(100px,12vw,168px) 0 0}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,5vw,80px);align-items:end;padding-top:30px;border-top:1px solid var(--ink)}
+.head h2{font-size:clamp(40px,4.6vw,66px);line-height:1.15}
+.head p{font-size:19px;color:var(--ink2);max-width:26em;padding-bottom:8px}
+@media (max-width:760px){.head{grid-template-columns:1fr}.head p{padding-bottom:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="pre">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lg" viewBox="0 0 1240 488"><g transform="translate(0,488) scale(0.1,-0.1)" fill="currentColor"><path d="M590 4621 c-113 -37 -211 -127 -251 -228 -31 -81 -31 -214 1 -297 31 -80 125 -175 203 -204 110 -42 229 -37 327 13 83 42 175 161 189 245 l6 35 1225 0 c1330 0 1289 2 1463 -56 212 -71 343 -154 507 -319 110 -112 142 -155 233 -321 54 -99 108 -260 128 -382 5 -33 11 -63 15 -68 3 -5 9 -86 14 -180 10 -173 1 -361 -21 -457 -5 -26 -15 -67 -21 -92 -50 -221 -165 -450 -311 -617 -159 -184 -421 -352 -664 -427 -186 -57 -199 -58 -973 -65 l-715 -6 0 -120 0 -120 2499 -3 c1637 -1 2503 -5 2511 -12 7 -6 14 -55 18 -128 5 -104 10 -127 40 -198 73 -174 184 -284 352 -351 l70 -28 370 0 370 0 100 28 c97 28 239 83 300 118 69 39 144 87 200 128 55 41 189 169 225 216 19 24 110 160 134 198 l16 27 1133 0 1133 0 57 -63 c167 -190 458 -176 604 30 48 68 66 135 61 239 -7 175 -93 286 -275 354 -19 7 -65 11 -115 8 -146 -7 -263 -82 -323 -208 -14 -30 -31 -66 -38 -80 l-13 -25 -1057 -3 -1057 -2 0 28 c0 15 5 43 11 62 7 21 14 159 18 343 4 192 10 308 16 309 6 1 32 -31 58 -71 162 -243 434 -423 752 -497 124 -29 438 -26 555 4 442 117 770 421 910 845 72 218 81 492 24 727 -65 265 -228 507 -456 676 -84 61 -247 144 -353 179 -209 68 -516 74 -745 16 -263 -67 -525 -250 -687 -479 -28 -40 -55 -73 -60 -73 -4 1 -10 133 -13 293 l-5 293 -650 3 c-731 3 -784 0 -972 -64 -199 -67 -356 -165 -503 -313 -120 -120 -152 -161 -211 -268 -13 -24 -29 -43 -34 -43 -6 0 -16 14 -24 32 -30 66 -136 212 -209 286 -167 169 -373 288 -596 343 -158 39 -458 36 -621 -6 -215 -56 -397 -159 -563 -319 -88 -85 -93 -88 -107 -70 -8 10 -15 25 -15 32 0 27 -95 210 -158 307 -46 69 -138 177 -214 251 -106 102 -161 145 -293 225 -96 58 -260 124 -375 150 -164 38 -174 38 -1457 38 l-1251 1 -51 58 c-32 38 -73 71 -113 92 -57 31 -72 34 -158 37 -52 1 -106 -1 -120 -6z m195 -205 c23 -14 54 -43 68 -65 23 -34 27 -52 27 -109 0 -61 -4 -74 -30 -110 -38 -53 -89 -77 -165 -77 -49 0 -67 5 -102 28 -80 55 -107 173 -59 259 49 90 174 125 261 74z m5235 -850 c188 -49 345 -138 463 -261 196 -204 278 -407 278 -690 1 -195 -20 -290 -99 -455 -30 -65 -145 -222 -193 -265 -209 -187 -430 -275 -690 -275 -117 0 -300 29 -324 51 -5 5 -16 9 -25 9 -8 0 -50 18 -93 40 -230 117 -397 305 -485 545 -46 124 -54 185 -50 364 4 172 5 178 41 286 102 300 317 519 607 620 70 24 137 42 185 49 61 9 331 -4 385 -18z m3015 2 c3 -13 4 -504 2 -1093 -4 -1231 3 -1138 -98 -1350 -73 -152 -242 -345 -388 -445 -90 -61 -253 -134 -346 -156 -70 -17 -122 -19 -405 -19 l-325 0 -50 27 c-65 34 -124 93 -153 151 -27 54 -47 156 -38 192 l6 25 378 0 c207 0 416 5 463 10 87 10 191 46 274 95 59 34 175 160 212 230 59 113 72 170 75 341 3 144 2 157 -16 170 -29 21 -74 17 -121 -10 -128 -76 -291 -116 -465 -116 -181 0 -292 26 -455 106 -292 142 -484 424 -535 784 -18 124 9 302 68 450 49 124 160 283 261 371 141 124 350 221 536 249 28 4 290 8 582 9 l533 1 5 -22z m1523 12 c69 -12 215 -54 247 -72 11 -6 45 -25 75 -41 115 -62 217 -152 304 -268 74 -98 114 -187 166 -364 18 -61 24 -309 10 -380 -7 -33 -15 -78 -19 -100 -7 -38 -25 -81 -77 -190 -99 -202 -284 -379 -490 -465 -138 -58 -242 -80 -385 -80 -183 0 -312 31 -482 116 -160 80 -329 257 -412 431 -53 110 -52 110 -76 198 -18 65 -22 109 -23 230 -1 94 4 169 12 200 60 230 130 362 267 503 137 142 351 254 535 281 80 12 275 12 348 1z m-3610 -1591 c110 -201 267 -362 462 -476 106 -61 197 -98 320 -130 152 -38 434 -42 573 -7 20 5 27 3 27 -8 0 -25 -98 -125 -145 -147 l-45 -21 -2022 2 -2023 3 115 87 c117 88 256 221 330 316 23 29 70 101 106 160 36 59 71 113 78 120 10 11 22 0 63 -55 158 -211 408 -379 661 -444 182 -47 449 -51 622 -9 95 23 222 71 290 110 25 14 56 31 70 38 40 20 157 110 221 169 65 61 165 189 217 281 20 34 41 61 46 59 6 -2 21 -23 34 -48z m4927 -693 c19 -15 46 -47 61 -72 88 -149 -85 -338 -247 -270 -19 8 -51 32 -73 54 -36 38 -39 46 -44 111 -4 64 -2 74 24 114 45 72 99 98 187 93 43 -3 66 -11 92 -30z"/><path d="M5662 3165 c-40 -8 -86 -21 -104 -29 -17 -9 -35 -16 -40 -16 -18 0 -124 -79 -164 -122 -48 -52 -106 -148 -130 -215 -22 -62 -31 -246 -14 -310 50 -200 213 -368 405 -419 75 -19 279 -19 333 0 107 38 171 76 239 142 111 109 173 253 173 406 0 236 -147 449 -370 536 -48 19 -196 44 -240 41 -8 -1 -48 -7 -88 -14z"/><path d="M7935 3166 c-165 -26 -293 -106 -389 -246 -78 -114 -102 -205 -93 -358 6 -108 30 -188 81 -263 86 -128 169 -191 326 -247 59 -21 296 -23 355 -3 147 50 273 144 340 257 80 132 80 127 83 512 l3 342 -26 10 c-37 14 -581 11 -680 -4z"/><path d="M10275 3166 c-230 -41 -403 -200 -461 -424 -17 -64 -18 -191 -3 -264 40 -194 211 -373 406 -424 80 -21 277 -20 340 1 149 51 276 159 340 291 86 175 85 342 -3 522 -37 76 -123 178 -171 202 -15 8 -43 25 -61 37 -40 27 -116 49 -209 63 -84 12 -86 12 -178 -4z"/><path d="M1347 3933 c-4 -3 -7 -557 -7 -1230 l0 -1223 1003 0 c1141 0 1089 -3 1323 84 105 39 257 137 349 225 199 191 293 362 360 651 23 100 31 348 16 465 -13 95 -46 238 -62 267 -5 10 -9 23 -9 29 0 29 -90 194 -151 274 -151 201 -333 333 -562 409 -162 54 -205 56 -1272 56 -540 0 -985 -3 -988 -7z m1983 -273 c123 -14 192 -34 305 -90 176 -85 315 -226 399 -403 72 -152 90 -240 90 -452 0 -188 -9 -244 -65 -399 -41 -112 -168 -284 -262 -355 -28 -22 -63 -49 -77 -59 -53 -41 -168 -93 -270 -124 -75 -22 -80 -22 -900 -28 -815 -5 -911 -3 -931 17 -6 6 -10 321 -9 922 0 841 1 915 17 941 9 16 24 31 32 33 34 10 1590 6 1671 -3z"/></g></symbol></svg>
+
+<style>
+.nav{position:fixed;top:0;left:0;right:0;z-index:30;height:76px;background:var(--paper);transition:box-shadow .3s}
+.nav.sc{box-shadow:0 1px 0 var(--line)}
+.nav .wrap{height:100%;display:flex;align-items:center;gap:32px;max-width:none}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand svg{width:84px;height:33px;color:var(--logo)}
+.brand span{font-size:17px;font-weight:500;letter-spacing:.1em}
+.links{display:flex;gap:34px;margin-left:auto;font-size:17px}
+.links a{text-decoration:none;color:var(--ink2);padding:6px 0;background:linear-gradient(var(--ink),var(--ink)) 0 100%/0 1.5px no-repeat;transition:background-size .35s var(--ease),color .2s}
+.links a:hover{color:var(--ink);background-size:100% 1.5px}
+.tel{font-size:17px;font-weight:500;text-decoration:none}
+.nav .btn{min-height:46px;padding:0 22px;font-size:16px}
+.menu{display:none;align-items:center;min-height:46px;padding:0 16px;border:0;border-radius:2px;box-shadow:inset 0 0 0 1.5px var(--ink);background:transparent;font:500 17px var(--f);color:var(--ink);cursor:pointer}
+@media (max-width:1080px){.nav .tel{display:none}}
+@media (max-width:880px){
+ .links{position:absolute;top:76px;left:0;right:0;flex-direction:column;gap:0;padding:4px max(5vw,22px) 16px;background:var(--paper);box-shadow:0 1px 0 var(--line),0 18px 30px -18px rgba(28,27,25,.35);display:none}
+ .links.open{display:flex}.links a{padding:15px 0;border-top:1px solid var(--line);background:none}.links a:first-child{border-top:0}
+ .menu{display:inline-flex;margin-left:auto}.brand span{display:none}.nav .wrap{gap:12px}
+}
+</style>
+<header class="nav" id="nav">
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="多哥科技工作室，回到頁首"><svg viewBox="0 0 1240 488" aria-hidden="true"><use href="#lg"/></svg><span>多哥科技工作室</span></a>
+  <nav class="links" id="links" aria-label="主選單"><a href="#products">產品</a><a href="#services">開發服務</a><a href="#process">合作流程</a><a href="#about">關於</a><a href="#contact">聯絡</a></nav>
+  <a class="tel num" href="tel:0958663504">0958-663-504</a>
+  <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links">選單</button>
+  <a class="btn" href="https://line.me/R/ti/p/@955knuhx">LINE 諮詢</a>
+ </div>
+</header>
+
+<main>
+<style>
+.story{position:relative;height:250vh}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1s var(--ease)}
+#gl.on{opacity:1}
+.hero{position:absolute;left:max(5vw,22px);top:50%;transform:translateY(-46%);width:min(660px,46vw)}
+.hero h1{font-size:clamp(48px,6.3vw,96px);line-height:1.14;letter-spacing:.02em}
+.hero .ln{display:block;overflow:hidden;padding-bottom:.08em}
+.hero .ln>span{display:block;transition:transform 1.2s var(--ease)}
+.hero .ln:nth-child(2)>span{transition-delay:.1s}
+.pre .hero .ln>span{transform:translateY(110%)}
+.hero .tag{margin-top:26px;font-size:22px;font-weight:500;letter-spacing:.03em;color:var(--ink2)}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;margin-top:44px}
+.acts .or{font-size:18px;color:var(--ink2)}
+.acts .or a{font-weight:500;color:var(--ink);text-decoration:none;border-bottom:1.5px solid var(--ink);padding-bottom:2px}
+.hero .tag,.hero .acts{transition:opacity .9s .35s,transform .9s .35s var(--ease)}
+.pre .hero .tag,.pre .hero .acts{opacity:0;transform:translateY(16px)}
+.over{position:absolute;opacity:0;visibility:hidden}
+.stm{left:max(5vw,22px);top:50%;transform:translateY(-50%);width:min(520px,40vw)}
+.stm p{font-size:clamp(26px,2.4vw,34px);line-height:1.6;font-weight:500;letter-spacing:.02em}
+.pnl{left:0;right:0;bottom:clamp(40px,8vh,96px);padding:0 22px;text-align:center}
+.pnl h2{font-size:clamp(40px,4.6vw,66px)}
+.nogl .pr .pic{display:none}.nogl .story{height:auto}.nogl .stage{position:relative;height:auto}.nogl #gl,.nogl .over{display:none}
+.nogl .hero{position:relative;top:auto;left:auto;transform:none;width:auto;max-width:720px;padding:170px max(5vw,22px) 60px}
+@media (max-width:760px){
+ .story{height:270vh}
+ .hero{left:22px;right:22px;top:auto;bottom:calc(64px + env(safe-area-inset-bottom));transform:none;width:auto}
+ .hero h1{font-size:clamp(40px,11vw,48px)}.hero .tag{font-size:18px;margin-top:16px}.acts{margin-top:26px;gap:14px 20px}
+ .stm{left:22px;right:22px;top:auto;bottom:calc(64px + env(safe-area-inset-bottom));transform:none;width:auto}.stm p{font-size:24px}
+ .pnl{bottom:calc(40px + env(safe-area-inset-bottom))}
+}
+</style>
+<noscript><style>.pre .hero .ln>span{transform:none}.pre .hero .tag,.pre .hero .acts{opacity:1;transform:none}.story{height:auto}.stage{position:relative;height:auto}#gl,.over,.pr .pic{display:none}.hero{position:relative;top:auto;left:auto;transform:none;width:auto;max-width:720px;padding:170px max(5vw,22px) 60px}</style></noscript>
+<section class="story" id="top" aria-label="首頁">
+ <div class="stage" id="stage">
+  <canvas id="gl" role="img" aria-label="一塊四層電路板的 3D 模型，往下捲動會轉動、攤平，再變成一整片量產拼板"></canvas>
+  <div class="hero" id="hero">
+   <h1><span class="ln"><span>做得出來，</span></span><span class="ln"><span>也量產得了。</span></span></h1>
+   <p class="tag">Do it. Go live.</p>
+   <div class="acts"><a class="btn" href="https://line.me/R/ti/p/@955knuhx">加 LINE 免費諮詢</a><p class="or">或來電 <a class="num" href="tel:0958663504">0958-663-504</a></p></div>
+  </div>
+  <div class="over stm" id="stm"><p>從第一片原型，就把料件、測試點和量產方式一起考慮進去。</p></div>
+  <div class="over pnl" id="pnl"><h2>從一片，到一整批。</h2></div>
+ </div>
+</section>
+
+<style>
+.row3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px);margin-top:clamp(56px,6vw,88px)}
+.pr .pic{position:relative;aspect-ratio:5/4;transition:transform .6s var(--ease)}
+.pr .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity 1s var(--ease)}
+.pr .pic img.ok{opacity:1}
+.pr:hover .pic{transform:translateY(-6px)}
+.pr h3{margin-top:22px;font-size:26px}
+.pr p{margin-top:12px;font-size:18px;color:var(--ink2);max-width:22em}
+@media (max-width:900px){.row3{grid-template-columns:1fr;max-width:560px}}
+</style>
+<section class="sec" id="products">
+ <div class="wrap">
+  <div class="head"><h2>產品</h2><p>自己研發的產品、交付的板子，和客戶的作品。</p></div>
+  <div class="row3">
+   <article class="pr"><div class="pic" data-th="th1" role="img" aria-label="機台聯網中控盒的 3D 模型"></div><h3>機台聯網中控盒</h3><p>裝在傳統產業的機台上，自動記錄運轉和停機，狀態即時傳到手機。目前開發中。</p></article>
+   <article class="pr"><div class="pic" data-th="th2" role="img" aria-label="四層電路板的 3D 模型"></div><h3>四層 PCB 板</h3><p>這次交付的四層控制板，規格和實拍照片整理中，近期補上。</p></article>
+   <article class="pr"><div class="pic" data-th="th3" role="img" aria-label="六片電路板排成的量產拼板示意圖，代表尚未公開的客戶作品"></div><h3>客戶作品</h3><p>多數案件簽有保密協議，取得客戶同意後陸續公開。</p></article>
+  </div>
+ </div>
+</section>
+
+<style>
+.idx{list-style:none;margin:clamp(48px,5vw,72px) 0 0;padding:0;border-bottom:1px solid var(--line)}
+.idx li{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr) minmax(0,1fr);gap:12px clamp(24px,3vw,56px);align-items:baseline;padding:34px 12px;border-top:1px solid var(--line);transition:background-color .3s}
+.idx li:hover{background:var(--paper2)}
+.idx h3{font-size:clamp(24px,2.2vw,30px)}
+.idx p{font-size:18px;color:var(--ink2)}
+.idx .t{font-size:17px;color:var(--mute)}
+.more{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;margin-top:44px}
+.more p{font-size:19px;color:var(--ink2)}
+.band{background:var(--paper2);padding-bottom:clamp(100px,12vw,168px);margin-top:clamp(100px,12vw,168px)}
+.band .idx li:hover{background:var(--paper)}
+@media (max-width:900px){.idx li{grid-template-columns:1fr;padding:28px 0}.idx li:hover{background:none}}
+</style>
+<section class="sec band" id="services">
+ <div class="wrap">
+  <div class="head"><h2>開發服務</h2><p>可以只委託其中一段，也可以整案交給我們統籌。</p></div>
+  <ul class="idx">
+   <li><h3>硬體與韌體</h3><p>把產品構想，做成能運作的控制板與原型。</p><p class="t">PCB 設計、MCU 與 FPGA、韌體、燒錄測試</p></li>
+   <li><h3>設備連網</h3><p>連接設備與感測器，遠端掌握現場狀態。</p><p class="t">Wi-Fi、BLE、LoRa、Sub-GHz、加密通訊</p></li>
+   <li><h3>App 與管理介面</h3><p>設備操作和日常管理，都有好用的介面。</p><p class="t">iOS、Android、Windows、Web 管理後台</p></li>
+   <li><h3>雲端與系統整合</h3><p>串起資料、後台與金流，少掉手動作業。</p><p class="t">MQTT、REST API、資料庫、既有系統串接</p></li>
+   <li><h3>AI 與流程自動化</h3><p>重複問答和例行流程，交給工具處理。</p><p class="t">AI 客服、LINE 官方帳號、RAG 知識庫</p></li>
+   <li><h3>外殼設計評估</h3><p>外觀、內部配置和組裝方式，一起規劃。</p><p class="t">外觀、開孔、內部配置、組裝評估</p></li>
+  </ul>
+  <div class="more"><a class="btn line" href="https://line.me/R/ti/p/@955knuhx">先聊可行性</a><p>初次諮詢免費，之後依需求報價。</p></div>
+ </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:clamp(56px,6vw,88px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
+.steps li{padding-top:26px;border-top:2px solid var(--ink)}
+.steps .n{display:block;font-size:clamp(56px,5vw,80px);line-height:1;font-weight:400;margin-bottom:26px}
+.steps h3{font-size:24px}
+.steps p{margin-top:12px;font-size:18px;color:var(--ink2)}
+@media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="process">
+ <div class="wrap">
+  <div class="head"><h2>合作流程</h2><p>整案 ODM 或單一階段都可以，範圍依專案約定。</p></div>
+  <ol class="steps">
+   <li><span class="n num">1</span><h3>規格與選型</h3><p>需求訪談、評估可行性，選定系統架構和料件。</p></li>
+   <li><span class="n num">2</span><h3>原型開發</h3><p>電路與韌體同步開發，做出第一版原型。</p></li>
+   <li><span class="n num">3</span><h3>軟體與整合</h3><p>App、控制軟體和後台串起來，整套一起測。</p></li>
+   <li><span class="n num">4</span><h3>小量製造與交付</h3><p>PCBA 發包、燒錄、整機測試，確認品質後交付。</p></li>
+  </ol>
+ </div>
+</section>
+
+<style>
+#about{padding-bottom:clamp(100px,12vw,168px)}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px clamp(32px,5vw,80px);margin-top:clamp(48px,5vw,72px)}
+.ab .say{font-size:clamp(26px,2.4vw,34px);line-height:1.6;font-weight:500;letter-spacing:.02em;text-wrap:balance}
+.facts{margin:0;border-top:1px solid var(--line)}
+.facts .r{display:grid;grid-template-columns:5em minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:17px;color:var(--mute)}
+.facts dd{margin:0;font-size:19px}
+@media (max-width:860px){.ab{grid-template-columns:1fr}}
+@media (max-width:480px){.facts .r{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="sec" id="about">
+ <div class="wrap">
+  <div class="head"><h2>關於多哥</h2></div>
+  <div class="ab">
+   <p class="say">位在台北的<span class="nw">軟硬體</span><span class="nw">開發工作室</span>，<span class="nw">從設計</span>、<span class="nw">原型</span>、<span class="nw">委外製造</span>、<span class="nw">品管</span>到<span class="nw">交付</span>，<span class="nw">都可以一起負責</span>。</p>
+   <dl class="facts">
+    <div class="r"><dt>團隊</dt><dd>資訊工程背景，研發成果獲國際研討會肯定</dd></div>
+    <div class="r"><dt>保密</dt><dd>可配合 NDA，智財與交付範圍寫進合約</dd></div>
+    <div class="r"><dt>進度</dt><dd>依里程碑交付，每個階段都能驗收</dd></div>
+    <div class="r"><dt>登記</dt><dd>合法商業登記，統一編號 <span class="num">00688840</span></dd></div>
+    <div class="r"><dt>回覆</dt><dd><span class="num">48</span> 小時內</dd></div>
+    <div class="r"><dt>地址</dt><dd><span class="num">106433</span> <span class="nw">臺北市大安區</span><span class="nw">忠孝東路4段300號5樓</span></dd></div>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<style>
+.cta{background:var(--or);color:var(--ink);padding:clamp(100px,11vw,160px) 0}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px clamp(32px,5vw,88px);align-items:start}
+.cta h2{font-size:clamp(38px,4.1vw,60px);line-height:1.2;word-break:keep-all}
+.cta h2 .b{display:block}
+.cta .sub{margin-top:24px;font-size:20px;color:var(--brown)}
+.cta .acts{margin-top:40px}
+.cta .btn.k:focus-visible{outline-color:var(--ink)}
+.ch{list-style:none;margin:48px 0 0;padding:0;border-top:1px solid rgba(28,27,25,.3)}
+.ch li{display:grid;grid-template-columns:4.5em minmax(0,1fr) auto;align-items:center;gap:8px 20px;padding:18px 0;border-bottom:1px solid rgba(28,27,25,.3)}
+.ch li>span{font-size:17px;color:var(--brown)}
+@media (max-width:560px){.ch li{grid-template-columns:minmax(0,1fr) auto;gap:2px 16px}.ch li>span{grid-column:1/-1}.ch a{font-size:20px}}
+.ch a{font-size:clamp(20px,2vw,26px);font-weight:500;text-decoration:none;overflow-wrap:anywhere}
+.ch a:hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1.5px}
+.cp{min-height:40px;padding:0 16px;border:0;border-radius:2px;box-shadow:inset 0 0 0 1.5px var(--ink);background:transparent;font:500 16px var(--f);color:var(--ink);cursor:pointer}
+.cp:hover{background:var(--ink);color:var(--or)}
+.sheet{background:var(--paper);padding:clamp(28px,3.4vw,48px);border-radius:2px;box-shadow:0 0 0 1px rgba(28,27,25,.12)}
+.sheet h3{font-size:24px;margin-bottom:24px}
+#fm{display:grid;gap:20px}
+#fm label{display:grid;gap:8px;font-size:17px;font-weight:500}
+#fm input,#fm textarea{font:400 18px/1.5 var(--f);color:var(--ink);padding:13px 15px;border:1.5px solid #888072;border-radius:2px;background:#FBFAF6;width:100%;transition:border-color .2s,box-shadow .2s}
+#fm input{min-height:56px}#fm textarea{min-height:150px;resize:vertical}
+#fm input:focus,#fm textarea:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 3px rgba(237,114,46,.35)}
+#fm .btn{justify-self:start}
+#fmsg{font-size:17px;min-height:1.6em;color:#9B3F0E}
+@media (max-width:900px){.cta .wrap{grid-template-columns:1fr}}
+</style>
+<section class="cta" id="contact">
+ <div class="wrap">
+  <div>
+   <h2><span class="b">還沒有完整規格，</span><span class="b">也可以先聊。</span></h2>
+   <p class="sub">說說你想做的東西，<span class="num">48</span> 小時內回覆。初次諮詢免費。</p>
+   <div class="acts"><a class="btn k" href="https://line.me/R/ti/p/@955knuhx">加 LINE 免費諮詢</a></div>
+   <ul class="ch">
+    <li><span>電話</span><a class="num" href="tel:0958663504">0958-663-504</a></li>
+    <li><span>LINE</span><a href="https://line.me/R/ti/p/@955knuhx">@955knuhx</a></li>
+    <li><span>Email</span><a href="mailto:addison@do-go-tech.com">addison@do-go-tech.com</a><button class="cp" type="button" data-c="addison@do-go-tech.com">複製</button></li>
+   </ul>
+  </div>
+  <div class="sheet">
+   <h3>留下需求</h3>
+   <form id="fm" novalidate>
+    <label>稱呼<input name="n" id="fn" autocomplete="name" required></label>
+    <label>Email<input name="e" id="fe" type="email" autocomplete="email" required></label>
+    <label>想做的東西<textarea name="m" id="fmm" placeholder="例如：PCB 與韌體開發、IoT 整合，或 ODM 原型與小量製造。" required></textarea></label>
+    <button class="btn k" type="submit">送出需求</button>
+    <p id="fmsg" role="status"></p>
+   </form>
+  </div>
+ </div>
+</section>
+</main>
+
+<style>
+.ft{background:var(--ink);color:#CFC9BC;padding:72px 0 calc(48px + env(safe-area-inset-bottom));font-size:16px;line-height:1.9}
+.ft .wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px 72px;align-items:start}
+.ft svg{width:100px;height:40px;color:var(--logo)}
+.ft .t{margin-top:10px;font-weight:500;color:var(--paper);letter-spacing:.04em}
+.ft a{color:var(--paper)}
+.ft :focus-visible{outline-color:var(--paper)}
+.ft .note{grid-column:1/-1;padding-top:24px;border-top:1px solid rgba(241,238,230,.16)}
+@media (max-width:760px){.ft .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="ft">
+ <div class="wrap">
+  <div><svg viewBox="0 0 1240 488" aria-hidden="true"><use href="#lg"/></svg><p class="t">Do it. Go live.</p></div>
+  <div><p>多哥科技工作室 Dogo Tech STUDIO</p><p><span class="num">106433</span> 臺北市大安區忠孝東路4段300號5樓</p><p>統一編號 <span class="num">00688840</span></p></div>
+  <div><p>addison@do-go-tech.com</p><p>旗下品牌 <a href="https://shankephoto.com/">閃格 Shanke</a></p><p>© <span class="num">2026</span> Dogo Tech Studio</p></div>
+  <p class="note">網站初稿，3D 圖為示意模型，實拍照片陸續補上。</p>
+ </div>
+</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const show=()=>document.body.classList.remove('pre');
+window.__fail=()=>{document.body.classList.add('nogl');show()};
+setTimeout(()=>{if(!window.__ready)window.__fail()},9000);
+setTimeout(show,1800);
+const nav=$('#nav');const sc=()=>nav.classList.toggle('sc',scrollY>8);addEventListener('scroll',sc,{passive:true});sc();
+const menu=$('#menu'),links=$('#links');
+menu.addEventListener('click',()=>{const o=links.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');menu.setAttribute('aria-expanded',false)}});
+$$('.cp').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(b.dataset.c);b.textContent='已複製'}catch(e){b.textContent='請手動複製'}setTimeout(()=>b.textContent='複製',2000)}));
+$('#fm').addEventListener('submit',e=>{e.preventDefault();const m=$('#fmsg');const n=$('#fn').value.trim(),em=$('#fe').value.trim(),t=$('#fmm').value.trim();
+ if(!n||!t||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent='請填寫稱呼、正確的 Email 和想做的東西。';return}
+ m.textContent='這是預覽版，表單還沒接上寄信功能，訊息沒有送出。請先用 LINE、電話或 Email 聯絡我們。'});
+}
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+
+
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
+try{await main()}catch(err){console.error(err);window.__fail&&window.__fail()}
+
+async function main(){
+const $=s=>document.querySelector(s);
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const prog=v=>{const b=$('#ldb');if(b)b.style.width=Math.round(v*100)+'%'};
+prog(.45);
+await Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,2500))]);
+const cv=$('#gl'),stage=$('#stage'),story=$('#top'),hero=$('#hero'),pnl=$('#pnl'),stm=$('#stm');
+const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+const scene=new THREE.Scene();
+const pmg=new THREE.PMREMGenerator(renderer);
+scene.environment=pmg.fromScene(new RoomEnvironment(),.04).texture;
+const sun=new THREE.DirectionalLight(0xffffff,1.5);sun.position.set(-5,9,8);scene.add(sun);
+scene.add(new THREE.HemisphereLight(0xfffaf2,0xd8d0c0,.45));
+const cam=new THREE.PerspectiveCamera(30,1,1,200);cam.position.set(0,0,16);
+
+/* board coordinates: 1 unit = 10 mm, x across, z front/back */
+const W=10,D=6.4,P=innerWidth<760?130:200,CW=W*P,CH=D*P;
+const cx=x=>(x+W/2)*P,cz=z=>(z+D/2)*P;
+const HOLES=[[-4.55,-2.75],[4.55,-2.75],[-4.55,2.75],[4.55,2.75]];
+const FIDS=[[-3.95,-2.85],[3.95,2.85],[-3.95,2.85]];
+const PADS=[],SILK=[],REF=[];
+const pad=(x,z,w,d)=>PADS.push([x,z,w,d]);
+const maxAn=renderer.capabilities.getMaxAnisotropy();
+function ctex(draw,w=CW,h=CH){const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');draw(g,w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=maxAn;return t}
+const lin=t=>{t.colorSpace=THREE.NoColorSpace;return t};
+const capUV=t=>{t.repeat.set(1/W,1/D);t.offset.set(.5,.5);return t};
+const LP=[...document.querySelectorAll('#lg path')].map(p=>new Path2D(p.getAttribute('d')));
+function logo(g,x,y,w,col){const s=w/1240;g.save();g.translate(x,y);g.scale(s,s);g.translate(0,488);g.scale(.1,-.1);g.fillStyle=col;LP.forEach(p=>g.fill(p));g.restore()}
+function poly(g,pts){g.beginPath();pts.forEach(([x,z],i)=>i?g.lineTo(cx(x),cz(z)):g.moveTo(cx(x),cz(z)))}
+function dot(g,x,z,r){g.beginPath();g.arc(cx(x),cz(z),r*P,0,Math.PI*2);g.fill()}
+function outline(g,i){g.beginPath();g.roundRect(i*P,i*P,CW-2*i*P,CH-2*i*P,Math.max(1,(.35-i)*P))}
+
+/* traces */
+const topTr=[
+ {w:.045,p:[[-4.22,.85],[-2.75,.85],[-2.05,.15],[-1.37,.15]]},
+ {w:.045,p:[[-4.22,.95],[-2.71,.95],[-2.01,.25],[-1.37,.25]]},
+ {w:.12,p:[[-4.22,1.25],[-3.9,1.25],[-3.6,1.55],[-3.6,1.76]]},
+ {w:.1,p:[[-3.12,2.27],[-2.65,2.27],[-2.65,1.27]]},
+ {w:.1,p:[[-2.65,.83],[-2.65,.5],[-1.9,-.25],[-1.37,-.25]]},
+ {w:.04,p:[[-.55,2.45],[-.55,1.75]]},{w:.04,p:[[-.3,2.45],[-.3,1.75]]},
+ {w:.04,p:[[-2.35,2.22],[-2.35,1.6]]},{w:.04,p:[[-1.55,2.22],[-1.55,1.6]]},
+ {w:.08,p:[[2.27,.3],[1.6,.3],[1.6,1.4]]}
+];
+for(let i=0;i<6;i++){const z=-.62+i*.09;topTr.push({w:.035,p:[[-.63,z],[.85,z],[1.25,z-.4],[2.27,z-.4]]})}
+for(let i=0;i<4;i++){const x0=-1.1+i*.1,zt=-.85-.1*(3-i),xf=.36+.127*i;topTr.push({w:.035,p:[[x0,-.72],[x0,zt],[xf,zt],[xf,-1.31]]})}
+for(let i=0;i<5;i++){const x0=-1.2+i*.1,zt=.7+.12*(4-i),xh=2.442+.254*i;topTr.push({w:.035,p:[[x0,.02],[x0,zt],[xh,zt],[xh,2.22]]})}
+for(let k=0;k<4;k++){const x=.175+.25*k;topTr.push({w:.04,p:[[x,2.4],[x,1.65]]})}
+const botTr=[{w:.1,p:[[-3.0,-1.2],[-3.0,0],[-2.2,.8],[1.6,.8],[1.6,1.4]]},{w:.05,p:[[-4.3,-.4],[-4.3,-1.6],[-3.8,-2.1],[2.6,-2.1],[3.3,-1.4],[4.2,-1.4],[4.2,-1.6]]}];
+for(let i=0;i<4;i++){const z=-2.55+i*.1;botTr.push({w:.035,p:[[-4.2+i*.35,-1.9],[-4.2+i*.35,z],[2.4-i*.1,z],[3.1-i*.1,z+.7]]})}
+for(let k=0;k<4;k++){const x=.175+.25*k;botTr.push({w:.035,p:[[x,1.65],[x,1.95+k*.08],[1.2+k*.35,1.95+k*.08],[1.2+k*.35,2.5]]})}
+const sigV=[[-.55,1.75],[-.3,1.75],[-2.35,1.6],[-1.55,1.6],[.175,1.65],[.425,1.65],[.675,1.65],[.925,1.65],[-3.0,-1.2],[1.6,1.4],[4.2,-1.6],[-4.3,-.4]];
+const gndV=[];
+for(let x=-3.5;x<=3.6;x+=.45){gndV.push([x,-3.0]);if(x<-1.0||x>1.4)gndV.push([x,3.02])}
+for(let z=-2.2;z<=2.3;z+=.45){if(z<.2||z>1.7)gndV.push([-4.82,z]);if(z>.8)gndV.push([4.82,z])}
+for(let x=2.35;x<=4.4;x+=.3)gndV.push([x,.66]);
+[[-1.75,.05],[-.3,-.95],[-2.75,2.6],[1.2,-.9],[2.0,-1.0]].forEach(v=>gndV.push(v));
+const TPS=[[-4.2,-1.9],[-3.85,-1.9],[-3.5,-1.9],[-3.15,-1.9],[1.2,2.5],[1.55,2.5],[1.9,2.5],[2.25,2.5]];
+
+/* materials */
+const M={
+ chip:new THREE.MeshStandardMaterial({color:0x202224,roughness:.7}),
+ blk:new THREE.MeshStandardMaterial({color:0x151617,roughness:.55}),
+ tin:new THREE.MeshStandardMaterial({color:0xd4d6d7,metalness:1,roughness:.3}),
+ gold:new THREE.MeshStandardMaterial({color:0xe2b85e,metalness:1,roughness:.3}),
+ cap:new THREE.MeshStandardMaterial({color:0xa98456,roughness:.6}),
+ res:new THREE.MeshStandardMaterial({color:0x141414,roughness:.5}),
+ cream:new THREE.MeshStandardMaterial({color:0xece6d3,roughness:.6}),
+ ind:new THREE.MeshStandardMaterial({color:0x3b3e41,roughness:.8}),
+ sub:new THREE.MeshStandardMaterial({color:0x1b252c,roughness:.5}),
+ led:new THREE.MeshStandardMaterial({color:0xf4c19c,emissive:0xED722E,emissiveIntensity:0,roughness:.3}),
+ led2:new THREE.MeshStandardMaterial({color:0xeef0f1,roughness:.25})
+};
+const B=(w,h,d)=>new THREE.BoxGeometry(w,h,d);
+const RB=(w,h,d,r)=>new RoundedBoxGeometry(w,h,d,2,r);
+function mesh(geo,mat,x=0,y=0,z=0){const m=new THREE.Mesh(geo,mat);m.position.set(x,y,z);return m}
+const compG=new THREE.Group(),comps=[];
+function add(g,x,z,ry=0){g.position.set(x,0,z);g.rotation.y=ry;compG.add(g);comps.push(g);return g}
+
+/* components */
+{const g=new THREE.Group();g.add(mesh(RB(.735,.316,.894,.1),M.tin,0,.158,0));g.add(mesh(B(.02,.2,.74),M.blk,-.37,.16,0));add(g,-4.66,.9);
+ for(let k=0;k<12;k++)pad(-4.22,.9-.275+k*.05,.12,.028);pad(-4.55,.37,.3,.14);pad(-4.55,1.43,.3,.14);REF.push(['J1',-4.05,1.75])}
+{const g=new THREE.Group();g.add(mesh(B(.65,.16,.35),M.chip,0,.09,0));g.add(mesh(B(.3,.02,.14),M.tin,0,.01,-.24));for(const o of[-.23,0,.23])g.add(mesh(B(.07,.02,.12),M.tin,o,.01,.23));add(g,-3.35,2.0);
+ pad(-3.35,1.76,.34,.2);for(const o of[-.23,0,.23])pad(-3.35+o,2.27,.1,.16);SILK.push([-3.35,2.0,.82,.8]);REF.push(['U2',-3.35,2.6])}
+{const g=new THREE.Group();g.add(mesh(RB(.42,.2,.42,.04),M.ind,0,.1,0));add(g,-2.65,1.05);pad(-2.82,1.05,.12,.4);pad(-2.48,1.05,.12,.4);REF.push(['L1',-2.2,1.45])}
+{const mk=ctex(g=>{g.fillStyle='#55595c';g.beginPath();g.arc(38,38,13,0,7);g.fill();g.fillStyle='#7d8185';g.textAlign='center';g.font='600 50px system-ui, -apple-system, Helvetica Neue, Arial';g.fillText('DG-M1',128,130);g.font='500 38px system-ui, -apple-system, Helvetica Neue, Arial';g.fillText('2612 A',128,185)},256,256);
+ const g=new THREE.Group();g.add(mesh(B(.7,.09,.7),M.chip,0,.045,0));const pl=mesh(new THREE.PlaneGeometry(.66,.66),new THREE.MeshStandardMaterial({map:mk,transparent:true,roughness:.8}),0,.0905,0);pl.rotation.x=-Math.PI/2;g.add(pl);add(g,-1.0,-.35);
+ for(let k=0;k<12;k++){const o=-.275+k*.05;pad(-1+o,-.72,.025,.08);pad(-1+o,.02,.025,.08);pad(-1.37,-.35+o,.08,.025);pad(-.63,-.35+o,.08,.025)}pad(-1,-.35,.45,.45);SILK.push([-1,-.35,.9,.9]);REF.push(['U1',-1.75,-.85])}
+{const g=new THREE.Group();g.add(mesh(RB(.32,.08,.25,.02),M.tin,0,.04,0));add(g,-1.0,-1.35);for(const[a,b]of[[-1,-1],[1,-1],[-1,1],[1,1]])pad(-1+a*.12,-1.35+b*.09,.1,.08);REF.push(['Y1',-1.45,-1.6])}
+{const g=new THREE.Group();g.add(mesh(B(.49,.15,.39),M.chip,0,.095,0));for(let j=0;j<4;j++)for(const s of[-1,1])g.add(mesh(B(.045,.03,.1),M.tin,-.19+j*.127,.025,s*.235));add(g,.55,-1.55);
+ for(let j=0;j<4;j++){pad(.36+j*.127,-1.31,.06,.14);pad(.36+j*.127,-1.79,.06,.14)}SILK.push([.55,-1.55,.62,.66]);REF.push(['U3',.55,-2.05])}
+{const mt=ctex(g=>{g.fillStyle='#1b252c';g.fillRect(0,0,510,360);g.strokeStyle='#d6ae58';g.lineWidth=7;g.lineJoin='round';g.beginPath();g.moveTo(405,330);g.lineTo(405,40);for(let i=0;i<4;i++){const x=405+i*24;g.lineTo(x+12,40);g.lineTo(x+12,150);g.lineTo(x+24,150);g.lineTo(x+24,40)}g.stroke();
+ g.strokeStyle='#e6e5df';g.lineWidth=3;g.strokeRect(380,16,120,328);g.fillStyle='#e6e5df';g.font='600 22px system-ui, -apple-system, Helvetica Neue, Arial';g.fillText('2.4 GHz',394,300);g.fillStyle='#d6ae58';for(let k=0;k<12;k++){g.beginPath();g.arc(22+k*30,4,8,0,Math.PI);g.fill();g.beginPath();g.arc(22+k*30,356,8,Math.PI,0);g.fill()}},510,360);
+ const g=new THREE.Group();g.add(mesh(B(2.55,.08,1.8),M.sub,0,.04,0));const tp=mesh(new THREE.PlaneGeometry(2.55,1.8),new THREE.MeshStandardMaterial({map:mt,roughness:.5}),0,.0805,0);tp.rotation.x=-Math.PI/2;g.add(tp);g.add(mesh(RB(1.8,.24,1.6,.03),M.tin,-.3,.2,0));add(g,3.47,-.4);
+ for(let k=0;k<12;k++){const x=2.28+k*.15;pad(x,-1.3,.08,.12);pad(x,.5,.08,.12)}SILK.push([3.47,-.4,2.68,1.95]);REF.push(['M1',2.4,-1.55])}
+{const g=new THREE.Group();g.add(mesh(RB(1.0,.6,.57,.03),M.cream,0,.3,0));g.add(mesh(B(.86,.012,.34),M.blk,0,.602,-.04));for(let k=0;k<4;k++)g.add(mesh(B(.06,.02,.06),M.gold,-.375+k*.25,.61,-.04));add(g,.55,2.68);
+ for(let k=0;k<4;k++)pad(.175+k*.25,2.68,.14,.14);SILK.push([.55,2.68,1.1,.68]);REF.push(['J2',-.15,2.95])}
+{const g=new THREE.Group();g.add(mesh(B(1.27,.25,.508),M.blk,0,.125,0));const pins=new THREE.InstancedMesh(B(.064,.6,.064),M.gold,10);const o=new THREE.Object3D();let n=0;for(let i=0;i<5;i++)for(const s of[-1,1]){o.position.set(-.508+.254*i,.3,s*.127);o.updateMatrix();pins.setMatrixAt(n++,o.matrix)}g.add(pins);add(g,2.95,2.35);
+ for(let i=0;i<5;i++)for(const s of[-1,1])pad(2.442+.254*i,2.35+s*.127,.16,.16);SILK.push([2.95,2.35,1.36,.6]);REF.push(['J3',2.95,2.85])}
+for(const x of[-2.35,-1.55]){const g=new THREE.Group();g.add(mesh(RB(.6,.12,.6,.02),M.tin,0,.06,0));const pl=mesh(new THREE.CylinderGeometry(.16,.16,.2,28),M.blk,0,.2,0);g.add(pl);add(g,x,2.5);for(const[a,b]of[[-1,-1],[1,-1],[-1,1],[1,1]])pad(x+a*.32,2.5+b*.22,.12,.1);REF.push([x<-2?'SW1':'SW2',x,2.97])}
+{const a=new THREE.Group();a.add(mesh(B(.16,.07,.08),M.led,0,.035,0));add(a,-.55,2.55);const b=new THREE.Group();b.add(mesh(B(.16,.07,.08),M.led2,0,.035,0));add(b,-.3,2.55);
+ for(const x of[-.55,-.3])for(const s of[-1,1])pad(x+s*.075,2.55,.07,.1);REF.push(['D1',-.62,2.85],['D2',-.24,2.85])}
+const PAS=[[-1.6,-.75,1,'c'],[-1.6,.05,1,'c'],[-.42,-.95,0,'c'],[-.42,.25,0,'c'],[-1.0,.32,0,'c'],[-1.5,-1.05,0,'c'],[-.55,-1.35,1,'c'],[-1.65,-.35,1,'r'],
+ [-2.75,2.1,1,'C'],[-2.95,2.1,1,'C'],[-3.95,2.1,1,'C'],[-2.2,1.05,1,'c'],[2.0,-1.55,0,'c'],[1.95,.75,0,'c'],[2.2,.75,0,'r'],[-.55,2.2,0,'r'],[-.3,2.2,0,'r'],
+ [-2.35,1.95,0,'r'],[-1.55,1.95,0,'r'],[-1.95,2.5,1,'c'],[.3,2.1,0,'r'],[.55,2.1,0,'r'],[.8,2.1,0,'c'],[1.1,-1.55,1,'c'],[0,-1.55,1,'r'],
+ [-3.95,.3,1,'r'],[-3.75,.3,1,'r'],[-3.95,1.6,1,'c'],[2.05,2.55,1,'r'],[2.05,2.2,1,'r'],[3.1,1.0,0,'c'],[3.4,1.0,0,'c'],[3.7,1.0,0,'r'],[4.45,1.5,1,'c'],[4.45,1.85,1,'c']];
+for(const[x,z,r,t]of PAS){const big=t==='C',L=big?.2:.16,Wd=big?.125:.08,H=t==='r'?.05:(big?.1:.08);const g=new THREE.Group();
+ g.add(mesh(B(L-.05,H,Wd),t==='r'?M.res:M.cap,0,H/2,0));for(const s of[-1,1])g.add(mesh(B(.03,H+.004,Wd+.004),M.tin,s*(L/2-.015),H/2+.002,0));add(g,x,z,r?Math.PI/2:0);
+ for(const s of[-1,1]){if(r)pad(x,z+s*L*.47,Wd+.03,.07);else pad(x+s*L*.47,z,.07,Wd+.03)}}
+comps.forEach(c=>{c.userData.t0=.3+.42*((c.position.x+5)/10)+Math.random()*.05});
+
+/* surfaces */
+function surface(g,side,metal){
+ const MK='#14191b',TR=side==='t'?topTr:botTr;
+ g.fillStyle=metal?'#000':MK;g.fillRect(0,0,CW,CH);
+ if(!metal){
+  g.fillStyle='#1b2225';outline(g,.12);g.fill();
+  g.lineCap='round';g.lineJoin='round';
+  g.strokeStyle=MK;for(const t of TR){poly(g,t.p);g.lineWidth=(t.w+.07)*P;g.stroke()}
+  g.fillStyle=MK;for(const v of sigV)dot(g,v[0],v[1],.085);
+  g.strokeStyle='#27322f';for(const t of TR){poly(g,t.p);g.lineWidth=t.w*P;g.stroke()}
+ }
+ const gold=metal?'#fff':'#d6ae58';
+ g.fillStyle=gold;
+ if(side==='t')for(const p of PADS)g.fillRect(cx(p[0]-p[2]/2),cz(p[1]-p[3]/2),p[2]*P,p[3]*P);
+ else for(const p of TPS)dot(g,p[0],p[1],.065);
+ for(const v of[...sigV,...gndV]){g.fillStyle=metal?'#fff':'#c4a050';dot(g,v[0],v[1],.045);g.fillStyle=metal?'#000':'#0c0e0f';dot(g,v[0],v[1],.022)}
+ for(const[x,z]of HOLES){g.fillStyle=gold;dot(g,x,z,.3)}
+ if(side==='t')for(const[x,z]of FIDS){g.fillStyle=metal?'#000':'#14181a';dot(g,x,z,.12);g.fillStyle=gold;dot(g,x,z,.05)}
+ if(metal)return;
+ const S='#ecebe5';g.strokeStyle=g.fillStyle=S;g.lineWidth=.022*P;g.textBaseline='middle';
+ const txt=(t,x,z,sz,al='left',wt=600)=>{g.font=`${wt} ${sz*P}px system-ui, -apple-system, Helvetica Neue, Arial, sans-serif`;g.textAlign=al;g.fillText(t,cx(x),cz(z))};
+ if(side==='t'){
+  for(const s of SILK)g.strokeRect(cx(s[0]-s[2]/2),cz(s[1]-s[3]/2),s[2]*P,s[3]*P);
+  for(const r of REF)txt(r[0],r[1],r[2],.1,'center');
+  logo(g,cx(-4.5),cz(-2.62),1.7*P,S);
+  txt('Dogo Tech STUDIO',-4.5,-1.72,.15,'left',700);txt('4-LAYER   REV A   2026.12',-4.5,-1.48,.09);
+  ['GND','3V3','TX','RX','IO0'].forEach((t,i)=>txt(t,2.442+.254*i,1.98,.065,'center'));
+  ['+','−','A','B'].forEach((t,i)=>txt(t,.175+.25*i,3.08,.09,'center'));
+ }else{
+  TPS.forEach((p,i)=>txt('TP'+(i+1),p[0],p[1]+.17,.075,'center'));
+  logo(g,cx(-1.6),cz(-.2),2.3*P,S);txt('Designed in Taipei',-1.6,.85,.13,'left',600);txt('Dogo Tech STUDIO   4L REV A',-1.6,1.1,.09);
+ }
+}
+function plane(g,kind){
+ g.clearRect(0,0,CW,CH);g.fillStyle='#b5602f';outline(g,.06);g.fill();
+ g.globalAlpha=.07;g.strokeStyle='#fff';g.lineWidth=1;for(let i=0;i<220;i++){const y=Math.random()*CH;g.beginPath();g.moveTo(0,y);g.lineTo(CW,y+(Math.random()-.5)*30);g.stroke()}g.globalAlpha=1;
+ g.globalCompositeOperation='destination-out';g.fillStyle=g.strokeStyle='#000';
+ for(const[x,z]of HOLES)dot(g,x,z,.3);for(const v of sigV)dot(g,v[0],v[1],.08);
+ const et=(t,x,z,sz)=>{g.font=`800 ${sz*P}px system-ui, -apple-system, Helvetica Neue, Arial, sans-serif`;g.textBaseline='middle';g.textAlign='left';g.fillText(t,cx(x),cz(z))};
+ if(kind==='pwr'){for(const v of gndV)dot(g,v[0],v[1],.07);g.lineWidth=.06*P;g.lineCap='square';poly(g,[[-2.3,-3.3],[-2.3,.32],[-5.2,.32]]);g.stroke();poly(g,[[-5.2,2.08],[-3.62,2.08],[-3.62,.32]]);g.stroke();
+}
+ else{for(const v of gndV)dot(g,v[0],v[1],.022)}
+ g.globalCompositeOperation='source-over';
+}
+const topTex=capUV(ctex(g=>surface(g,'t',false))),topMet=capUV(lin(ctex(g=>surface(g,'t',true))));
+const botTex=capUV(ctex(g=>surface(g,'b',false))),botMet=capUV(lin(ctex(g=>surface(g,'b',true))));
+const gndTex=ctex(g=>plane(g,'gnd')),pwrTex=ctex(g=>plane(g,'pwr'));
+prog(.75);
+
+/* stack */
+function shape(){const s=new THREE.Shape(),r=.35,a=-W/2,b=-D/2,c=W/2,d=D/2;
+ s.moveTo(a+r,b);s.lineTo(c-r,b);s.quadraticCurveTo(c,b,c,b+r);s.lineTo(c,d-r);s.quadraticCurveTo(c,d,c-r,d);s.lineTo(a+r,d);s.quadraticCurveTo(a,d,a,d-r);s.lineTo(a,b+r);s.quadraticCurveTo(a,b,a+r,b);
+ for(const[x,z]of HOLES){const h=new THREE.Path();h.absarc(x,-z,.16,0,Math.PI*2,true);s.holes.push(h)}return s}
+const sheet=th=>{const g=new THREE.ExtrudeGeometry(shape(),{depth:th,bevelEnabled:false,curveSegments:20});g.rotateX(-Math.PI/2);return g};
+const side=new THREE.MeshStandardMaterial({color:0xb5aa7e,roughness:.85});
+const fr4=new THREE.MeshStandardMaterial({color:0xcdbf8c,roughness:.65,transparent:true,opacity:.96});
+const topM=new THREE.MeshStandardMaterial({map:topTex,metalnessMap:topMet,metalness:1,roughness:.5,envMapIntensity:.6});
+const botM=new THREE.MeshStandardMaterial({map:botTex,metalnessMap:botMet,metalness:1,roughness:.5,envMapIntensity:.6});
+const cuM=t=>new THREE.MeshStandardMaterial({map:t,alphaTest:.5,metalness:.6,roughness:.42,side:THREE.DoubleSide});
+const pivot=new THREE.Group();scene.add(pivot);
+const LAY=[];
+function lay(m,base,k){const g=new THREE.Group();g.add(m);g.position.y=base;g.userData={base,k};pivot.add(g);LAY.push(g);return g}
+function cu(t){const m=new THREE.Mesh(new THREE.PlaneGeometry(W,D),cuM(t));m.rotation.x=-Math.PI/2;return m}
+const gL4=lay(new THREE.Mesh(sheet(.03),[botM,side]),-.09,-3);
+lay(new THREE.Mesh(sheet(.035),[fr4,fr4]),-.06,-2);
+const gL3=lay(cu(pwrTex),-.0245,-1);
+lay(new THREE.Mesh(sheet(.05),[fr4,fr4]),-.025,0);
+const gL2=lay(cu(gndTex),.0255,1);
+lay(new THREE.Mesh(sheet(.035),[fr4,fr4]),.025,2);
+const gL1=lay(new THREE.Mesh(sheet(.03),[topM,side]),.06,3);
+compG.position.y=.03;gL1.add(compG);
+const CU=[gL1,gL2,gL3,gL4];
+/* production panel: the same board, tab-routed, with rails (3 x 2 wide, 2 x 3 on narrow screens) */
+const stack=new THREE.Group();pivot.add(stack);LAY.forEach(g=>stack.add(g));
+function mergeComps(){compG.updateMatrixWorld(true);const inv=compG.matrixWorld.clone().invert(),bk=new Map(),m4=new THREE.Matrix4();
+ const push=(geo,mtx,mat)=>{const g=geo.index?geo.toNonIndexed():geo.clone();g.applyMatrix4(mtx);for(const k of Object.keys(g.attributes))if(k!=='position'&&k!=='normal'&&k!=='uv')g.deleteAttribute(k);g.clearGroups();if(!bk.has(mat))bk.set(mat,[]);bk.get(mat).push(g)};
+ compG.traverse(o=>{if(!o.isMesh)return;const b=new THREE.Matrix4().multiplyMatrices(inv,o.matrixWorld);
+  if(o.isInstancedMesh){for(let i=0;i<o.count;i++){o.getMatrixAt(i,m4);push(o.geometry,new THREE.Matrix4().multiplyMatrices(b,m4),o.material)}}else push(o.geometry,b,o.material)});
+ const out=new THREE.Group();for(const[mat,list]of bk){const mg=mergeGeometries(list,false);if(mg)out.add(new THREE.Mesh(mg,mat))}return out}
+const liteC=mergeComps();
+const PN=innerWidth<760,COLS=PN?2:3,ROWS=PN?3:2,GAP=.3,RAIL=1,PW=COLS*W+(COLS-1)*GAP+2*(GAP+RAIL),PD=ROWS*D+(ROWS-1)*GAP+2*(GAP+RAIL);
+const cX=c=>(c-(COLS-1)/2)*(W+GAP),rZ=r=>(r-(ROWS-1)/2)*(D+GAP);
+const SLOTS=[];for(let rw=0;rw<ROWS;rw++)for(let c=0;c<COLS;c++)SLOTS.push([cX(c),rZ(rw)]);
+const MAIN=PN?0:1,panel=new THREE.Group();pivot.add(panel);
+const topGeo=gL1.children[0].geometry,bodyGeo=sheet(.15),parts=[];
+SLOTS.forEach((sl,i)=>{if(i===MAIN)return;const b=new THREE.Group();b.add(mesh(topGeo,[topM,side],0,.06,0));b.add(mesh(bodyGeo,[botM,side],0,-.09,0));const c=liteC.clone();c.position.y=.09;b.add(c);b.position.set(sl[0],0,sl[1]);b.visible=false;panel.add(b);parts.push(b)});
+const TOOL=[[-(PW/2-RAIL/2),-(PD/2-RAIL/2)],[PW/2-RAIL/2,-(PD/2-RAIL/2)],[-(PW/2-RAIL/2),PD/2-RAIL/2],[PW/2-RAIL/2,PD/2-RAIL/2]];
+const FP=PN?36:56,fx=x=>(x+PW/2)*FP,fz=z=>(z+PD/2)*FP;
+const fTex=ctex(g=>{g.fillStyle='#14191b';g.fillRect(0,0,PW*FP,PD*FP);g.fillStyle='#1b2225';g.fillRect(.15*FP,.15*FP,(PW-.3)*FP,(PD-.3)*FP);
+ const dt=(x,z,r,c)=>{g.fillStyle=c;g.beginPath();g.arc(fx(x),fz(z),r*FP,0,Math.PI*2);g.fill()};
+ for(const[x,z]of TOOL)dt(x,z,.34,'#d6ae58');
+ for(const[x,z]of[[-(PW/2-3),-(PD/2-RAIL/2)],[PW/2-3,PD/2-RAIL/2],[PW/2-3,-(PD/2-RAIL/2)]]){dt(x,z,.2,'#101415');dt(x,z,.08,'#e0bb68')}
+ g.fillStyle='#ecebe5';g.textBaseline='middle';g.font=`600 ${.42*FP}px system-ui, -apple-system, Helvetica Neue, Arial, sans-serif`;
+ g.fillText(`Dogo Tech STUDIO   PANEL ${COLS} × ${ROWS}   REV A`,fx(-PW/2+4.2),fz(-(PD/2-RAIL/2)));
+ g.textAlign='right';g.fillText('Designed in Taipei',fx(PW/2-4.2),fz(PD/2-RAIL/2));
+ logo(g,fx(-PW/2+4.2),fz(PD/2-RAIL/2)-.3*FP,1.5*FP,'#ecebe5')},Math.round(PW*FP),Math.round(PD*FP));
+fTex.repeat.set(1/PW,1/PD);fTex.offset.set(.5,.5);
+function fShape(){const s=new THREE.Shape(),a=-PW/2,b=-PD/2;s.moveTo(a,b);s.lineTo(-a,b);s.lineTo(-a,-b);s.lineTo(a,-b);s.lineTo(a,b);
+ const h=new THREE.Path(),ia=a+RAIL,ib=b+RAIL;h.moveTo(ia,ib);h.lineTo(ia,-ib);h.lineTo(-ia,-ib);h.lineTo(-ia,ib);h.lineTo(ia,ib);s.holes.push(h);
+ for(const[x,z]of TOOL){const t=new THREE.Path();t.absarc(x,-z,.16,0,Math.PI*2,true);s.holes.push(t)}return s}
+const fGeo=new THREE.ExtrudeGeometry(fShape(),{depth:.18,bevelEnabled:false,curveSegments:16});fGeo.rotateX(-Math.PI/2);
+const fg=new THREE.Group();fg.add(mesh(fGeo,[new THREE.MeshStandardMaterial({map:fTex,roughness:.5,envMapIntensity:.6}),side],0,-.09,0));
+fg.visible=false;panel.add(fg);
+const tg=new THREE.Group(),tabG=B(.5,.16,.45),tabR=B(.45,.16,.5),xb=[],zb=[];
+for(let k=0;k<=COLS;k++)xb.push((k-COLS/2)*(W+GAP));for(let k=0;k<=ROWS;k++)zb.push((k-ROWS/2)*(D+GAP));
+for(let r=0;r<ROWS;r++)for(const x of xb)for(const dz of[-1.6,1.6])tg.add(mesh(tabG,side,x,0,rZ(r)+dz));
+for(let c=0;c<COLS;c++)for(const z of zb)for(const dx of[-3,3])tg.add(mesh(tabR,side,cX(c)+dx,0,z));
+tg.visible=false;panel.add(tg);
+
+
+/* gateway box for the product card */
+function gateway(){const g=new THREE.Group();
+ const shell=new THREE.MeshStandardMaterial({color:0xe6e7e3,roughness:.55});
+ g.add(mesh(RB(2.4,1.5,1.0,.14),shell));
+ g.add(mesh(RB(1.9,.62,.05,.02),new THREE.MeshStandardMaterial({color:0x1c2123,roughness:.3}),-.05,.14,.49));
+ const disp=ctex(c=>{c.fillStyle='#0f1314';c.fillRect(0,0,512,110);c.fillStyle='#ED722E';c.font='700 50px -apple-system, "PingFang TC", "Noto Sans TC", system-ui, sans-serif';c.textBaseline='middle';c.fillText('運轉 01:42:07',24,58)},512,110);
+ const dp=mesh(new THREE.PlaneGeometry(1.1,.236),new THREE.MeshStandardMaterial({map:disp,emissive:0xffffff,emissiveMap:disp,emissiveIntensity:.9}),.22,.1,.517);g.add(dp);
+ [[-.82,0xED722E,2.2],[-.64,0xED722E,0],[-.46,0x8d9396,0]].forEach(([x,c,e])=>g.add(mesh(new THREE.CircleGeometry(.045,24),new THREE.MeshStandardMaterial({color:c,emissive:c,emissiveIntensity:e}),x,.1,.518)));
+ g.add(mesh(RB(1.5,.28,.34,.03),new THREE.MeshStandardMaterial({color:0xED722E,roughness:.55}),-.25,.86,.18));
+ for(let i=0;i<6;i++)g.add(mesh(new THREE.CylinderGeometry(.07,.07,.03,20),M.tin,-.875+i*.25,1.01,.18));
+ g.add(mesh(new THREE.CylinderGeometry(.12,.12,.14,24),M.tin,.92,.81,-.15));
+ const ant=mesh(new THREE.CapsuleGeometry(.075,1.0,6,16),M.blk,.95,1.45,-.15);ant.rotation.z=-.1;g.add(ant);
+ const lt=ctex(c=>logo(c,0,0,400,'#F86E0B'),400,158);const lp=mesh(new THREE.PlaneGeometry(.62,.245),new THREE.MeshStandardMaterial({map:lt,transparent:true,roughness:.5}),-.62,-.42,.502);g.add(lp);
+ return g}
+
+/* poses: the board turns, lies flat, then becomes a panel */
+const KW=[[0,{x:2.9,y:-.5,s:.6,rx:.92,ry:-.55,rz:.05,c:0,pa:0}],[.05,{x:2.9,y:-.5,s:.6,rx:.92,ry:-.55,rz:.05,c:0,pa:0}],[.17,{x:2.85,y:-.15,s:.6,rx:.6,ry:-.2,rz:0,c:0,pa:0}],[.36,{x:2.85,y:-.15,s:.6,rx:.55,ry:.45,rz:0,c:0,pa:0}],[.5,{x:0,y:.25,s:.47,rx:.98,ry:0,rz:0,c:0,pa:0}],[.55,{x:0,y:.75,s:.27,rx:1,ry:0,rz:0,c:0,pa:.02}],[.7,{x:0,y:.9,s:.26,rx:1.02,ry:.04,rz:0,c:0,pa:1}],[1,{x:0,y:1,s:.25,rx:1.05,ry:.12,rz:0,c:0,pa:1}]];
+const KN=[[0,{x:0,y:2.3,s:.7,rx:.92,ry:-.55,rz:.05,c:0,pa:0}],[.05,{x:0,y:2.3,s:.7,rx:.92,ry:-.55,rz:.05,c:0,pa:0}],[.17,{x:0,y:2.2,s:.9,rx:.6,ry:-.2,rz:0,c:0,pa:0}],[.36,{x:0,y:2.2,s:.9,rx:.55,ry:.45,rz:0,c:0,pa:0}],[.5,{x:0,y:1.4,s:.8,rx:.98,ry:0,rz:0,c:0,pa:0}],[.55,{x:0,y:1.6,s:.4,rx:1,ry:0,rz:0,c:0,pa:.02}],[.7,{x:0,y:1.9,s:.39,rx:1.02,ry:.04,rz:0,c:0,pa:1}],[1,{x:0,y:2,s:.38,rx:1.05,ry:.12,rz:0,c:0,pa:1}]];
+const ss=u=>u*u*(3-2*u),cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v));
+function pose(K,p){let i=0;while(i<K.length-2&&p>K[i+1][0])i++;const[a,A]=K[i],[b,Bp]=K[i+1];const u=ss(cl((p-a)/(b-a)));const o={};for(const k in A)o[k]=A[k]+(Bp[k]-A[k])*u;return o}
+const shT=ctex(c=>{const r=c.createRadialGradient(128,128,2,128,128,128);r.addColorStop(0,'rgba(40,30,20,.42)');r.addColorStop(.45,'rgba(40,30,20,.15)');r.addColorStop(1,'rgba(40,30,20,0)');c.fillStyle=r;c.fillRect(0,0,256,256)},256,256);
+
+/* product renders: each object floats over its own soft shadow */
+function setImg(id,src){const el=document.querySelector('[data-th="'+id+'"]');if(!el)return;const im=new Image();im.alt='';im.decoding='async';im.onload=()=>im.classList.add('ok');im.src=src;el.prepend(im)}
+function fitSnap(obj,ry,el,gap,w,h){
+ const g=new THREE.Group();g.add(obj);g.rotation.y=ry;scene.add(g);g.updateMatrixWorld(true);
+ const bx=new THREE.Box3(),tb=new THREE.Box3();g.traverseVisible(m=>{if(!m.isMesh)return;if(!m.geometry.boundingBox)m.geometry.computeBoundingBox();bx.union(tb.copy(m.geometry.boundingBox).applyMatrix4(m.matrixWorld))});
+ const sz=bx.getSize(new THREE.Vector3()),sy=bx.min.y-gap,ctr=bx.getCenter(new THREE.Vector3());
+ const sh=mesh(new THREE.PlaneGeometry(sz.x*1.12,sz.z*1.25),new THREE.MeshBasicMaterial({map:shT,transparent:true,depthWrite:false,toneMapped:false,opacity:.9}),ctr.x,sy,ctr.z);sh.rotation.x=-Math.PI/2;scene.add(sh);
+ ctr.y=(bx.max.y+sy)/2;const pts=[];for(let i=0;i<8;i++)pts.push(new THREE.Vector3(i&1?bx.max.x:bx.min.x,i&2?bx.max.y:sy,i&4?bx.max.z:bx.min.z));for(const a of[-1,1])for(const b of[-1,1])pts.push(new THREE.Vector3(ctr.x+a*sz.x*.56,sy,ctr.z+b*sz.z*.62));
+ const c=new THREE.PerspectiveCamera(26,w/h,.5,800),v=new THREE.Vector3();let d=sz.length()*2,lo=1;
+ for(let k=0;k<4;k++){c.position.set(ctr.x,ctr.y+d*Math.sin(el),ctr.z+d*Math.cos(el));c.lookAt(ctr);c.updateMatrixWorld();c.updateProjectionMatrix();let ex=0;lo=1;for(const q of pts){v.copy(q).project(c);ex=Math.max(ex,Math.abs(v.x)/.97,Math.abs(v.y)/.94);lo=Math.min(lo,v.y)}d*=ex}
+ renderer.setSize(w,h,false);renderer.render(scene,c);
+ {const q=document.createElement('canvas');q.width=w;q.height=h;const x=q.getContext('2d',{willReadFrequently:true});x.drawImage(cv,0,0,w,h);const D=x.getImageData(0,0,w,h).data;let x0=w,y0=h,x1=0,y1=0;
+  for(let yy=0;yy<h;yy+=2)for(let xx=0;xx<w;xx+=2)if(D[(yy*w+xx)*4+3]>3){if(xx<x0)x0=xx;if(xx>x1)x1=xx;if(yy<y0)y0=yy;if(yy>y1)y1=yy}
+  if(x1>x0&&y1>y0){const k=Math.min(.94*w/(x1-x0),.94*h/(y1-y0));c.zoom=k;c.updateProjectionMatrix();c.setViewOffset(w,h,((x0+x1)/2-w/2)*k,(h/2+(y1-h/2)*k)-.97*h,w,h);renderer.render(scene,c)}}const u=cv.toDataURL('image/webp',.92);scene.remove(g,sh);g.remove(obj);return u}
+for(const g of LAY)g.position.y=g.userData.base;fr4.opacity=.96;
+try{
+ M.led.emissiveIntensity=1.8;pivot.position.set(0,0,0);pivot.scale.setScalar(1);pivot.rotation.set(0,0,0);
+ setImg('th2',fitSnap(pivot,-.55,.62,1,900,720));
+ fg.visible=tg.visible=true;parts.forEach(b=>{b.visible=true;b.position.y=0});stack.position.set(SLOTS[MAIN][0],0,SLOTS[MAIN][1]);
+ setImg('th3',fitSnap(pivot,-.42,.72,2.4,900,720));
+ fg.visible=tg.visible=false;parts.forEach(b=>b.visible=false);stack.position.set(0,0,0);
+ const gw=gateway();setImg('th1',fitSnap(gw,-.55,.32,.4,900,720));
+}catch(e){console.warn(e)}
+scene.add(pivot);M.led.emissiveIntensity=0;
+prog(1);
+
+/* layout + loop */
+let K=KW,narrow=false;
+function resize(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/h;narrow=w<760;K=narrow?KN:KW;
+ const z=Math.max(16,(narrow?11:13.6)/(.5359*cam.aspect));cam.position.set(0,0,z);cam.updateProjectionMatrix()}
+addEventListener('resize',resize);resize();
+const shadow=new THREE.Mesh(new THREE.PlaneGeometry(1,1),new THREE.MeshBasicMaterial({map:shT,transparent:true,depthWrite:false,toneMapped:false}));shadow.renderOrder=-1;scene.add(shadow);
+let mx=0,my=0,tx=0,ty=0;addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1},{passive:true});
+let ps=0,t0=0,ip=rm?1:0,shown=false;
+const eo=u=>1-Math.pow(1-u,3),eio=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
+function storyP(){const r=story.getBoundingClientRect();return cl(-r.top/Math.max(1,r.height-innerHeight))}
+function vis(el,a){el.style.opacity=a;el.style.visibility=a>0?'visible':'hidden'}
+function frame(now){
+ requestAnimationFrame(frame);
+ const r=story.getBoundingClientRect();if(r.bottom<0&&ip>=1)return;
+ const time=now/1000;
+ if(!rm&&t0)ip=cl((now-t0)/2000);
+ if(ip>.8&&!shown){shown=true;document.body.classList.remove('pre')}
+ const p=storyP();ps+=(p-ps)*(rm?1:.12);
+ if(!rm){mx+=(tx-mx)*.05;my+=(ty-my)*.05}
+ const o=pose(K,ps),heroK=1-cl(ps/.08);
+ const eIn=rm?0:1.1*(1-eio(cl(ip/.32)));
+ pivot.position.set(o.x,o.y,0);pivot.scale.setScalar(o.s);
+ pivot.rotation.set(o.rx+my*.04,o.ry+(rm?0:Math.sin(time*.35)*.05*heroK)+mx*.08,o.rz);
+ for(const g of LAY)g.position.y=g.userData.base+g.userData.k*.55*eIn;
+ fr4.opacity=.96-.46*cl(eIn);
+ const pa=o.pa,mv=eio(cl(pa/.35));stack.position.set(SLOTS[MAIN][0]*mv,0,SLOTS[MAIN][1]*mv);
+ {const u=cl(pa/.4);fg.visible=u>0;fg.position.y=-(1-eo(u))*2.5}
+ parts.forEach((b,i)=>{const u=cl((pa-.25-i*.1)/.35);b.visible=u>0;b.position.y=-(1-eo(u))*2.5});
+ {const u=cl((pa-.72)/.22);tg.visible=u>0;tg.position.y=-(1-eo(u))*1.2}
+ for(const c of comps){const u=rm?1:cl((ip-c.userData.t0)/.16);c.visible=u>0;c.position.y=(1-eo(u))*1.7}
+ M.led.emissiveIntensity=ip<.97?0:1.8;
+ shadow.position.set(o.x,o.y-(2.9+2.3*cl(eIn)+2.6*pa)*o.s,-1.5);shadow.scale.set(11.5*o.s*(1+(narrow?1.1:2.2)*pa),1.8*o.s*(1+.8*pa),1);shadow.material.opacity=(.9-.3*cl(eIn))*cl(ip/.35);
+ vis(hero,cl(1-(ps-.03)/.05));
+ vis(stm,cl((ps-.12)/.05)*cl(1-(ps-.37)/.05));
+ vis(pnl,cl((ps-.66)/.06));pnl.style.transform=`translateY(${(1-cl((ps-.66)/.06))*16}px)`;
+ renderer.render(scene,cam);
+}
+window.__ready=true;
+requestAnimationFrame(frame);
+setTimeout(()=>{cv.classList.add('on');t0=performance.now()+150;if(rm){document.body.classList.remove('pre');shown=true}},200);
+}
+
+
+</script>
+</body>
+</html>
