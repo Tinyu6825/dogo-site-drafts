@@ -117,10 +117,9 @@ input,textarea{caret-color:var(--or)}
  <div class="stage" id="stage">
   <canvas id="gl" role="img" aria-label="懸浮的四層電路板 3D 模型，往下捲動會拆開、組回，再變成一整片量產拼板"></canvas>
   <div class="hero" id="hero">
-   <h1><span class="ln"><span>做得出來，</span></span><span class="ln"><span>也量產得了。</span></span></h1>
+   <h1><span class="ln"><span>做得出原型，</span></span><span class="ln"><span>也做得到量產。</span></span></h1>
    <p class="tag">Do it. Go live.</p>
-   <p class="lede">台北的軟硬體開發工作室。電路、韌體、App 到雲端，可以只委託一段，也可以整個 ODM 交給我們。</p>
-   <div class="ctas"><a class="btn p" href="https://line.me/R/ti/p/@955knuhx">加 LINE 免費諮詢</a></div>
+   <div class="ctas"><a class="btn p" href="https://line.me/R/ti/p/@955knuhx">LINE 諮詢</a></div>
   </div>
   <div class="pnl" id="pnl"><h2>從一片，到一整批。</h2><p>從第一片原型，就把料件、測試點和量產方式一起考慮進去。</p></div>
  </div>
@@ -141,7 +140,7 @@ input,textarea{caret-color:var(--or)}
 .pcard:hover{translate:0 -6px}
 .pcard::before{content:"";position:absolute;left:16%;right:16%;top:70%;height:9%;border-radius:50%;background:radial-gradient(closest-side,rgba(20,22,24,.26),rgba(20,22,24,0));z-index:-1}
 .pcard img{position:absolute;left:2%;top:9%;width:96%;height:auto;aspect-ratio:1/1;object-fit:contain;opacity:0;transition:opacity .8s;z-index:-1}
-.vsheet{position:absolute;left:9%;right:9%;top:18%;height:44%;border-radius:22px;z-index:0;background:linear-gradient(160deg,rgba(255,255,255,.5),rgba(255,255,255,.22));-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(255,255,255,.55),0 18px 40px rgba(20,22,24,.08)}
+.vsheet{position:absolute;left:0;right:0;top:6%;bottom:0;border-radius:24px;z-index:0;background:linear-gradient(160deg,rgba(255,255,255,.5),rgba(255,255,255,.22));-webkit-backdrop-filter:blur(14px) saturate(140%);backdrop-filter:blur(14px) saturate(140%);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 1px rgba(255,255,255,.55),0 18px 40px rgba(20,22,24,.08)}
 .pcard img.ok{opacity:1}
 .pcap{position:absolute;left:0;right:0;bottom:0;padding:50px 24px 24px;border-radius:24px}
 .pcap.gl{background:linear-gradient(180deg,rgba(255,255,255,.34),rgba(255,255,255,.62) 38%,rgba(255,255,255,.82))}
@@ -157,7 +156,7 @@ input,textarea{caret-color:var(--or)}
   <div class="shelf">
    <article data-r><div class="pcard" data-th="th1" role="img" aria-label="機台聯網中控盒的 3D 模型"><div class="pcap gl"><h3>機台聯網中控盒</h3><p>裝在傳統產業的機台上，自動記錄運轉和停機，狀態即時傳到手機。目前開發中。</p></div></div></article>
    <article data-r><div class="pcard" data-th="th2" role="img" aria-label="四層電路板的 3D 模型"><div class="pcap gl"><h3>四層 PCB 板</h3><p>這次交付的四層控制板，規格和實拍照片整理中，近期補上。</p></div></div></article>
-   <article data-r><div class="pcard" data-th="th3" data-veil role="img" aria-label="隔著毛玻璃的量產拼板示意圖，代表尚未公開的客戶作品"><div class="vsheet" aria-hidden="true"></div><div class="pcap gl"><h3>客戶作品</h3><p>多數案件簽有保密協議，取得客戶同意後陸續公開。</p></div></div></article>
+   <article data-r><div class="pcard" data-th="th3" role="img" aria-label="六片電路板排成的量產拼板示意圖，代表尚未公開的客戶作品"><div class="pcap gl"><h3>客戶作品</h3><p>多數案件簽有保密協議，取得客戶同意後陸續公開。</p></div></div></article>
   </div>
  </div>
 </section>
@@ -173,7 +172,7 @@ input,textarea{caret-color:var(--or)}
 .svl li:nth-child(-n+2){border-top:0;padding-top:2px}
 .svl h3{font-size:21px;line-height:1.4}
 .svl p{margin:8px 0 0;font-size:17px;color:#363b40}
-.svl .t{margin-top:10px;font-size:16px;color:var(--mute)}
+
 @media (max-width:900px){.svp{grid-template-columns:1fr}}
 @media (max-width:600px){.svl{grid-template-columns:1fr}.svl li:nth-child(2){border-top:1px solid rgba(20,22,24,.09);padding-top:22px}}
 </style>
@@ -181,14 +180,14 @@ input,textarea{caret-color:var(--or)}
  <div class="glow" aria-hidden="true"></div>
  <div class="wrap">
   <div class="svp gl" data-r>
-   <div class="svh"><h2>開發服務</h2><p>可以只委託其中一段，也可以整案交給我們統籌。</p><a class="btn p" href="https://line.me/R/ti/p/@955knuhx">先聊可行性</a></div>
+   <div class="svh"><h2>開發服務</h2><p>部分委託或是整包交給我們，都沒問題。</p><a class="btn p" href="https://line.me/R/ti/p/@955knuhx">先聊聊可行性</a></div>
    <ul class="svl">
-    <li><h3>硬體與韌體</h3><p>把產品構想，做成能運作的控制板與原型。</p><p class="t">PCB 設計、MCU／FPGA、韌體、燒錄測試</p></li>
-    <li><h3>設備連網</h3><p>連接設備與感測器，遠端掌握現場狀態。</p><p class="t">Wi-Fi、BLE、LoRa、Sub-GHz、加密通訊</p></li>
-    <li><h3>App 與管理介面</h3><p>設備操作和日常管理，都有好用的介面。</p><p class="t">iOS、Android、Windows、Web 管理後台</p></li>
-    <li><h3>雲端與系統整合</h3><p>串起資料、後台與金流，少掉手動作業。</p><p class="t">MQTT、REST API、資料庫、既有系統串接</p></li>
-    <li><h3>AI 與流程自動化</h3><p>重複問答和例行流程，交給工具處理。</p><p class="t">AI 客服、LINE 官方帳號、RAG 知識庫</p></li>
-    <li><h3>外殼設計評估</h3><p>外觀、內部配置和組裝方式，一起規劃。</p><p class="t">外觀、開孔、內部配置、組裝評估</p></li>
+    <li><h3>硬體與韌體</h3><p>把產品構想，做成能運作的控制板與原型。</p></li>
+    <li><h3>設備連網</h3><p>連接設備與感測器，遠端掌握現場狀態。</p></li>
+    <li><h3>App 與管理介面</h3><p>設備操作和日常管理，都有好用的介面。</p></li>
+    <li><h3>雲端與系統整合</h3><p>串起資料、後台與金流，少掉手動作業。</p></li>
+    <li><h3>AI 與流程自動化</h3><p>重複問答和例行流程，交給工具處理。</p></li>
+    <li><h3>外殼設計評估</h3><p>外觀、內部配置和組裝方式，一起規劃。</p></li>
    </ul>
   </div>
  </div>
